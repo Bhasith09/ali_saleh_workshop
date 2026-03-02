@@ -1,0 +1,221 @@
+[33mcommit 60109749993ebea06f6b91a56f528c3133053848[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 23:11:59 2025 +0530
+
+    docker requirement update
+
+[33mcommit 194404872dacfa2e1b354966779379f8cc538173[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 22:51:15 2025 +0530
+
+    sql modified
+
+[33mcommit b63de565ab69b4c462dad75acaab2d0046700f62[m[33m ([m[1;32msql[m[33m)[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 22:39:02 2025 +0530
+
+    added new sql details of infinityfree
+
+[33mcommit d88bce425a650b9e26dbd1df0dde886e7cc63d18[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 13:14:13 2025 +0530
+
+    added spacing between home 180px
+
+[33mcommit 9de1d514234591f3729be9e8225feae0642fcf7d[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 13:02:09 2025 +0530
+
+    added spacing between home 160px
+
+[33mcommit ed38d76927283d871c211bacb2e61c29728b6f39[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 13:00:15 2025 +0530
+
+    added spacing between home
+
+[33mcommit a7b69ebd8bf0142b47c680e072bf406fc25feabd[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 12:56:28 2025 +0530
+
+    added spacing between home image abnd service 8
+
+[33mcommit f3c3f8cffb197db606f6f3fc4f7c058b7eff2121[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 12:51:24 2025 +0530
+
+    added spacing between home image abnd service 7
+
+[33mcommit dca704609f8f48b87335d334dbbbecbafc27b850[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 12:44:25 2025 +0530
+
+    added spacing between home image abnd service and adjusted togle menu button
+
+[33mcommit 41616433d2da7b624f2b7e5ce0d032d0d1ad4fec[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 12:27:09 2025 +0530
+
+    added spacing between home image abnd service section 7 home image bottom space
+
+[33mcommit 742ef8ebf1ba2593beec471fc82b6003f39aa10f[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 12:03:17 2025 +0530
+
+    added spacing between home image abnd service section 6 android
+
+[33mcommit 609029fc0357cd47dae33971514d4d025823a539[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 11:24:12 2025 +0530
+
+    added spacing between home image abnd service section 5
+
+[33mcommit 30caa2ef9832a52d2efa4ed098f0651182a5ed9e[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 11:21:27 2025 +0530
+
+    added spacing between home image abnd service section 4
+
+[33mcommit 6c6129296a677b0fdd2827ddf821b424f8397fd2[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 11:19:00 2025 +0530
+
+    added spacing between home image abnd service section 3
+
+[33mcommit 1950d9beff034dc4faacfb4778a8d5dea0faae27[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 11:15:55 2025 +0530
+
+    added spacing between home image abnd service section 2
+
+[33mcommit 2ee232dabf0cf747286a6bf1832df50f90770aca[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 11:08:27 2025 +0530
+
+    added spacing between home image abnd service section
+
+[33mcommit 78a102a4b09a445a4a9fcd4ba87b3370c9af9318[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 10:57:10 2025 +0530
+
+    added home-images mobile view
+
+[33mcommit 413f52090de4bf90690b8a9a2b2a66da30229e12[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 10:42:28 2025 +0530
+
+    adjusted mobile view for img 6-11
+
+[33mcommit e5f285a2bca1ae03f96dea77fbb61212bf8a2783[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 27 10:30:15 2025 +0530
+
+    Curved the img 6,7,8,9,10
+
+[33mcommit 9ee609a3f7eb32e6122ffe1eda333eb10918e9ac[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Mon May 26 18:43:37 2025 +0530
+
+    added dockerfile
+
+[33mcommit 506bfb1b295c3f4c91d4915ce9f7cd425ae3701e[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Mon May 26 09:39:51 2025 +0530
+
+    removed email and whatsapp sms
+
+[33mcommit 1b76b4ae33679803d1068d3c90f50bbf1c544f5f[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Mon May 26 09:16:01 2025 +0530
+
+    again requiremente
+
+[33mcommit d712aeb53b9260e54a471d051b9b4ae6f2f3b508[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 18:50:01 2025 +0530
+
+    removed procfile
+
+[33mcommit a61dba9530e7b117ce1bc268c6f3fc627c667d7c[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 13:19:27 2025 +0530
+
+    removed  pywin32
+
+[33mcommit d18ab7a73f38a3866e7db35bd1d36cef8f5be398[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 13:00:41 2025 +0530
+
+    added pywin 32
+
+[33mcommit d247bc3f439e05094d295f6399d2a6851c0e382c[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 12:29:29 2025 +0530
+
+    added final commit
+
+[33mcommit e33c1b832ce3ce29143e954813b475b1b97dbbb4[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 12:14:44 2025 +0530
+
+    added new procfile
+
+[33mcommit 894583d2da2fc740eb923970f801f0efa11068d8[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 12:09:19 2025 +0530
+
+    added new procfile
+
+[33mcommit f41652f8a85cdb0691f6362a428d02a406dadb2f[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 11:55:22 2025 +0530
+
+    Added requiremnts.txt gunicorn
+
+[33mcommit 20ff2e82843de7f6636bba19309beda5e5b6d690[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 11:50:06 2025 +0530
+
+    Added requiremnts.txt
+
+[33mcommit 39978ed8da443b0ca3816ee6e80404b27e4abb46[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 11:37:08 2025 +0530
+
+    Add python-dotenv to requirements
+
+[33mcommit 95912939d164bf6e496ddd2a699d3d1d1f307f2d[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Sun May 25 11:23:49 2025 +0530
+
+    ready to deploy again
+
+[33mcommit 1c0e714ecd6d9e030d8ddc6f6e01f7aefb387508[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Fri May 23 21:19:19 2025 +0530
+
+    Responsive mobile view and nav fixes
+
+[33mcommit 18d65110c41b151d03df557bbf101cd1933bb222[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 20 11:51:55 2025 +0530
+
+    everything is set excpt .env
+
+[33mcommit de84bbeb2c9dd57f2ed756d8f6f236ec6e4a3604[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Tue May 20 11:20:36 2025 +0530
+
+    modified env
+
+[33mcommit c69c509d2d0b480c6b9d42ae8fe528126814df47[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Mon May 19 20:33:52 2025 +0530
+
+    Remove .env from Git tracking
+
+[33mcommit b6901a2ba1d78b6af4e7b7aa2d8621fe79986d4a[m
+Author: Bhasith <bhasith009@gmail.com>
+Date:   Mon May 19 20:22:09 2025 +0530
+
+    Initial commit

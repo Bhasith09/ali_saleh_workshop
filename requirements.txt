@@ -1,0 +1,5 @@
+Flask
+flask-mysqldb
+python-dotenv
+requests
+PyWavelets==1.7.0

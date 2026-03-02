@@ -1,0 +1,238 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALI SALEH AL JARAYAN MAINTENANCE CAR WORKSHOP </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<style>
+    .golden-text {
+        color: #FFD700;
+        font-family: 'Arial', sans-serif;
+        font-size: 2.5rem;
+        font-weight: bold;
+    }
+
+    .cta-button {
+        display: inline-block;
+        background-color: #FFD700;
+        color: black;
+        padding: 10px 20px;
+        text-align: center;
+        border-radius: 5px;
+        font-size: 1.2rem;
+        text-decoration: none;
+        margin-top: 20px;
+        transition: background-color 0.3s ease;
+    }
+
+    .cta-button:hover {
+        background-color: #e6c100;
+    }
+
+    .services-section {
+        background: url("{{ url_for('static', filename='images/img5.jpg') }}") no-repeat center center/cover;
+        padding: 80px 20px;
+        color: white;
+        text-align: center;
+        position: relative;
+    }
+
+    .services-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: black;
+        opacity: 0.8;
+        z-index: 1;
+    }
+
+    .services-content {
+        position: relative;
+        z-index: 2;
+    }
+</style>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <!-- Logo and Arabic name -->
+            <div class="logo">
+                <img src="{{ url_for('static', filename='images/cars.png') }}" alt="Garage Logo" class="garage-logo">
+                <a href="#home">
+                    <h1 class="arabic-name">ورشة علي صالح الجريان لصيانة السيارات</h1>
+                </a>
+            </div>
+            <div class="mobile-toggle" onclick="toggleMenu()">☰</div>
+
+        <!-- Navigation links -->
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="{{ url_for('check_booking') }}">Status</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="hero-content">
+        <div class="scrolling-text">
+            Your Trusted Destination for Top-Quality Car Care in Saudi Arabia — Where Innovation Meets Customer Satisfaction.
+        </div>
+
+        <h1 class="golden-text">ALI SALEH AL JARAYAN MAINTENANCE CAR WORKSHOP</h1>
+        <p>Your Trusted Auto Repair Partner</p>
+        <a href="#booking" class="cta-button">Book Your Service Now</a>
+        
+        <!-- Hero images -->
+        <div class="home-images">
+            <img src="{{ url_for('static', filename='images/img1.jpg') }}" alt="Car Service 1">
+            <img src="{{ url_for('static', filename='images/img2.jpg') }}" alt="Car Service 2">
+            <img src="{{ url_for('static', filename='images/img3.jpg') }}" alt="Car Service 3">
+            <img src="{{ url_for('static', filename='images/img4.jpg') }}" alt="Car Service 4">
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="section services-section">
+    <div class="services-content">
+        <h2>Our Services</h2>
+        <div class="service-cards">
+            <!-- Individual Service Cards -->
+            <div class="service-card">
+                <img src="{{ url_for('static', filename='images/img6.jpg') }}" alt="Mechanical Service" class="service-icon">
+                <h3>Mechanical Services</h3>
+                <p>"Expert Engine, Transmission, and Mechanical Repairs by Certified Professionals."</p>
+            </div>
+
+            <div class="service-card">
+                <img src="{{ url_for('static', filename='images/img7.jpg') }}" alt="Electrical Services" class="service-icon">
+                <h3>Electrical Services</h3>
+                <p>"Complete Electrical Diagnostics and Repairs, Ensuring Your Cars Systems Run Safely and Smoothly."</p>
+            </div>
+
+            <div class="service-card">
+                <img src="{{ url_for('static', filename='images/img8.jpg') }}" alt="Painting" class="service-icon">
+                <h3>Painting</h3>
+                <p>"Restore Your Vehicle Beauty With Precision Painting and Premium Finish For a Flawless, new look."</p>
+            </div>
+
+            <div class="service-card">
+                <img src="{{ url_for('static', filename='images/img9.png') }}" alt="Denting" class="service-icon">
+                <h3>Denting</h3>
+                <p>"Expert Dent Removal to Restore Your Vehicle Original Shape With Precision and Care."</p>
+            </div>
+
+            <div class="service-card">
+                <img src="{{ url_for('static', filename='images/img10.jpg') }}" alt="Insurance" class="service-icon">
+                <h3>Insurance Assistance</h3>
+                <p>"In Collaboration with Leading Car Insurance Providers In Saudi Arabia, We Facilitate Seamless Claims Processing."</p>
+            </div>
+
+            <div class="service-card">
+                <img src="{{ url_for('static', filename='images/img11.jpg') }}" alt="Technical Service" class="service-icon">
+                <h3>Technical Services</h3>
+                <p>"We deliver a Perfect and Satisfied Technical Service on Your Ac works, Engine work, Breaking work, etc..."</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Us Section -->
+<section class="about-section" id="about">
+    <h1>About <span class="highlight">Us</span></h1>
+    <p class="about-intro">
+        Our Workshop! Located in <span class="highlight">Thoqbah Industrial City</span>, <span class="highlight">Al Khobar</span>,
+        is a trusted leader in automotive <span class="highlight">repair</span> and <span class="highlight">Maintenance</span>.
+        Offering expert Mechanical, Electrical, Denting, Painting and Insurance Services with a commitment to <span class="highlight">Excellence</span> and <span class="highlight">Customer</span> Satisfaction.
+    </p>
+
+    <div class="about-content">
+        <img src="{{ url_for('static', filename='images/img12.jpg') }}" alt="About Image" class="about-image">
+        <div class="about-text">
+            <h2><span class="highlight">Our Story</span></h2>
+            <p>
+                Founded with a vision to offer trustworthy and high-quality automobile services, we have built a reputation for excellence.
+                Every car we service tells a story of dedication, skill, and genuine care. We believe in building lasting relationships with our customers through honesty and professionalism.
+            </p>
+        </div>
+    </div>
+
+    <div class="choose-us">
+        <h2>Why Choose Us?</h2>
+        <ul>
+            <li>Experienced Professionals</li>
+            <li>Fast and Reliable Service</li>
+            <li>Transparent Pricing</li>
+            <li>Comprehensive Insurance Assistance</li>
+            <li>Strategic Location</li>
+            <li>Comfortable Waiting Lounge with Wi-Fi & Refreshments</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking" class="section booking booking-bg">
+    <h2>Book a Service</h2>
+    <form action="{{ url_for('handle_booking') }}" method="POST">
+        <!-- Booking form inputs -->
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <input type="text" name="car_name" placeholder="Car Name" required>
+        <textarea name="message" rows="4" placeholder="Service Details" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section contact">
+    <h2>Contact Us</h2>
+    <p><strong>RIYAZ SULAIMAN BEARY</strong></p>
+    <p><strong>Phone:</strong> +966 539487113 | +966 509633419</p>
+    <p><strong>Email:</strong> contact@garagename.com</p>
+    <p><strong>Address:</strong> Thoqbah, Industrial City, Al Khobar, Saudi Arabia</p>
+    <p><strong>Operating Hours:</strong></p>
+    <p><strong>Saturday to Thursday:</strong> 8:00 AM - 12:00 PM & 2:00 PM - 8:00 PM</p>
+    <p><strong>Friday:</strong> Closed</p>
+
+    <!-- Social Media Links -->
+    <div class="social-links">
+        <a href="https://www.instagram.com/yourusername" target="_blank">
+            <img src="{{ url_for('static', filename='images/instagram.png') }}" alt="Instagram" class="social-icon">
+        </a>
+        <a href="https://wa.me/966510987003" target="_blank">
+            <img src="{{ url_for('static', filename='images/whatsapp.png') }}" alt="WhatsApp" class="social-icon">
+        </a>
+        <a href="https://www.linkedin.com/in/yourprofile" target="_blank">
+            <img src="{{ url_for('static', filename='images/linkedin.png') }}" alt="LinkedIn" class="social-icon">
+        </a>
+        <a href="https://www.google.com/maps/dir/26.2542624,50.1999024/Ali+Saleh+Aljrayan+2+car+maintenance+workshop,+2804+Makkah+Al+Mukarramah+St,+8713,+Sinayiat+Al+Thuqba,+Al+Khobar+34626/@26.2540055,50.1974932,17z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3e49c2bca7603b11:0xada75e75e3ec4a25!2m2!1d50.2000482!2d26.2537045?entry=ttu&g_ep=EgoyMDI2MDIyNS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+            <img src="{{ url_for('static', filename='images/google-maps.png') }}" alt="Google Maps" class="social-icon">
+        </a>
+    </div>
+</section>
+
+<!-- External JS File -->
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 Ali Saleh Al Jarayan Car Maintenance Workshop. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
